@@ -66,7 +66,7 @@ The simulator models a mission control system where decisions affect the outcome
 ## How to Run
 
 1. Compile the program:
-   g++ projectr.cpp -o mission
+   g++ main.cpp -o mission
 
 2. Run the executable:
    ./mission
